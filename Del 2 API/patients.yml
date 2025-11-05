@@ -1,0 +1,20 @@
+patients:
+  id:
+    1:
+      age: 37
+      allergies: Cake
+      blood_type: A-
+      first_name: Farah
+      last_name: Dusomerihimlen
+    2:
+      age: 55
+      allergies: Crack
+      blood_type: Nutella
+      first_name: Fatma
+      last_name: obesseion
+    3:
+      age: 27
+      allergies: The color red
+      bloodtype: Chemical X
+      first_name: Hagrid
+      last_name: Mozart
