@@ -21,7 +21,9 @@ def read_yaml():
 def write_yaml(data):
     with open("patients.yml", "w") as y:
         yaml.dump(data, y)
-
+        """
+        adds new patient to yaml file
+        """
 
 
 @app.post("/add_patient")
@@ -33,3 +35,10 @@ def add_new_patient(json_data):
     new.setdefault(len(new) + 1, json_data)
     write_yaml(data)
     return {'message': 'Patient added successfully'}, 201
+
+@app.get("/health_data")
+def get_health_data():
+    """get all data from patients
+    """
+    data = read_yaml()
+    return data
